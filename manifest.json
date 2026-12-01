@@ -1,0 +1,14 @@
+{
+  "name": "Spice Corner – Order Online",
+  "short_name": "Spice Corner",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#b4361d",
+  "description": "Order food online and confirm on WhatsApp. Pay via GPay / UPI.",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
