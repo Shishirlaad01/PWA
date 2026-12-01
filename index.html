@@ -159,7 +159,7 @@ function render(){
   const grouped = {};
   list.forEach(p => (grouped[p.category] ||= []).push(p));
 
-  let html = usingDemo ? `<div class="banner">Demo menu shown. Connect a Google Sheet via SHEET_API_URL to load real products.</div>` : "";
+  let html = "";
   if(!list.length) html += `<div class="loading">No items found</div>`;
   for(const cat in grouped){
     html += `<div class="cat-title">${esc(cat)}</div>`;
